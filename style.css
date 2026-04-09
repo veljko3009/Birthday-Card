@@ -1,0 +1,218 @@
+
+.font-pacifico {
+    font-family: 'Pacifico', cursive;
+}
+
+.font-nunito {
+    font-family: 'Nunito', sans-serif;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes flicker {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1) translateX(-50%);
+    }
+
+    25% {
+        opacity: 0.8;
+        transform: scale(0.95) translateX(-50%);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.05) translateX(-50%);
+    }
+
+    75% {
+        opacity: 0.9;
+        transform: scale(0.98) translateX(-50%);
+    }
+}
+
+@keyframes bounce-in {
+    0% {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    70% {
+        transform: scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slide-up {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+.animate-flicker {
+    animation: flicker 0.5s ease-in-out infinite;
+}
+
+.animate-bounce-in {
+    animation: bounce-in 0.6s ease-out;
+}
+
+.animate-slide-up {
+    animation: slide-up 0.8s ease-out forwards;
+}
+
+.transform-style-3d {
+    transform-style: preserve-3d;
+}
+
+.backface-hidden {
+    backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+    transform: rotateY(180deg);
+}
+
+.balloon {
+    position: absolute;
+    bottom: -100px;
+    opacity: 0.8;
+    animation: rise 10s infinite ease-in;
+    pointer-events: none;
+}
+
+@keyframes rise {
+    0% {
+        bottom: -100px;
+        transform: translateX(0) rotate(0deg);
+    }
+
+    100% {
+        bottom: 110vh;
+        transform: translateX(100px) rotate(20deg);
+    }
+}
+
+.fade-in-text {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: slide-up 0.6s ease-out forwards;
+}
+
+.fade-in-text:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.fade-in-text:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.fade-in-text:nth-child(3) {
+    animation-delay: 0.5s;
+}
+
+.fade-in-text:nth-child(4) {
+    animation-delay: 0.7s;
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #fce7f3;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #f472b6;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ec4899;
+}
+
+#birthday-title {
+    background-size: 200% auto;
+    animation: gradient-shift 3s ease infinite;
+}
+
+@keyframes gradient-shift {
+    0% {
+        background-position: 0% center;
+    }
+
+    50% {
+        background-position: 100% center;
+    }
+
+    100% {
+        background-position: 0% center;
+    }
+}
+
+#confetti-canvas {
+    pointer-events: none;
+}
+
+@media (max-width: 768px) {
+    .animate-float {
+        animation-duration: 4s;
+    }
+
+    #birthday-title {
+        font-size: 3rem;
+    }
+}
+
+
+button {
+    touch-action: manipulation;
+}
+
+.candle-wrapper {
+    transition: transform 0.2s;
+}
+
+.candle-wrapper:active {
+    transform: scale(0.95);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+::selection {
+    background: #f472b6;
+    color: white;
+}
